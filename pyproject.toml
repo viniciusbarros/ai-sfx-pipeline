@@ -11,4 +11,5 @@ dependencies = [
     "pip>=25.3",
     "pydub>=0.25.1",
     "python-dotenv>=1.2.1",
+    "streamlit>=1.51.0",
 ]
